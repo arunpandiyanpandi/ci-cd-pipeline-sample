@@ -1,0 +1,14 @@
+{
+  "name": "ci-cd-pipeline-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample Node.js app for a Jenkins, GitHub, and Docker CI/CD pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
